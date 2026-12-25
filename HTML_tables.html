@@ -1,0 +1,152 @@
+<!-- Tables are used to display data in rows and columns. -->
+<!-- <table>
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+    </tr>
+
+    <tr>
+        <td>Ravi</td>
+        <td>20</td>
+        <td>CSE</td>
+    </tr>
+
+    <tr>
+        <td>Anu</td>
+        <td>19</td>
+        <td>ECE</td>
+    </tr>
+</table> -->
+
+
+<!-- <table>
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Java</td>
+            <td>90</td>
+        </tr>
+
+        <tr>
+            <td>HTML</td>
+            <td>85</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td>Total</td>
+            <td>175</td>
+        </tr>
+    </tfoot>
+</table> -->
+
+
+<!-- A. colspan — Merge columns
+
+<table>
+    <tr>
+        <th colspan="2">Student Details</th>
+    </tr>
+    <tr>
+        <td>Name</td>
+        <td>Ravi</td>
+    </tr>
+</table>
+-->
+
+<!-- B. rowspan — Merge rows
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Subject</th>
+    </tr>
+    <tr>
+        <td rowspan="2">Ravi</td>
+        <td>Java</td>
+    </tr>
+    <tr>
+        <td>HTML</td>
+    </tr>
+</table> 
+-->
+
+<!-- 
+<table>
+    <caption>Student Marks</caption>
+    <tr>
+        <th>Subject</th>
+        <th>Marks</th>
+    </tr>
+    <tr>
+        <td>Java</td>
+        <td>90</td>
+    </tr>
+</table>
+-->
+
+<!-- 
+scope is an attribute of the <th> tag.
+
+It tells the browser and screen readers which cells a particular heading describes.
+
+In simple words, it tells us whether a heading belongs to a row or a column.
+
+There are two commonly used values:
+- scope="col" — The heading describes a column.
+- scope="row" — The heading describes a row.
+
+<table border="1">
+    <tr>
+        <th scope="col">Name</th>
+        <th scope="col">Age</th>
+        <th scope="col">Course</th>
+    </tr>
+
+    <tr>
+        <td>Ravi</td>
+        <td>20</td>
+        <td>CSE</td>
+    </tr>
+
+    <tr>
+        <td>Anu</td>
+        <td>19</td>
+        <td>ECE</td>
+    </tr>
+</table>
+-->
+
+<!-- 
+<table border="1">
+    <tr>
+        <th></th>
+        <th scope="col">Java</th>
+        <th scope="col">HTML</th>
+    </tr>
+
+    <tr>
+        <th scope="row">Ravi</th>
+        <td>90</td>
+        <td>85</td>
+    </tr>
+
+    <tr>
+        <th scope="row">Anu</th>
+        <td>80</td>
+        <td>95</td>
+    </tr>
+</table>
+-->
+
+<!-- 
+solid	───────────	A single, continuous solid line.
+dashed	─ ─ ─ ─ ─ ─	A series of short square-ended dashes.
+dotted	• • • • • •	A series of round dots.
+double	═══════════	Two parallel solid lines (requires border-width of at least 3px to see both lines).
+-->
