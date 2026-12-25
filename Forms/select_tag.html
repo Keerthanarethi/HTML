@@ -1,0 +1,62 @@
+<!-- 
+The HTML <select> tag is used to create a drop-down list for user input, 
+    containing <option> tags to display the available choices. 
+    It provides functionality for selecting one or multiple options from a list. 
+-->
+
+<!-- 
+autofocus: Automatically focuses the dropdown when the page loads using the autofocus attribute.
+disabled: Makes the dropdown unclickable and unusable with the disabled attribute.
+form: Specifies one or more forms that the select element belongs to through the form attribute.
+multiple: Allows selecting multiple values from the dropdown by using the multiple attribute.
+name: Defines a name for the dropdown to reference form data or JavaScript via the name attribute.
+required: Ensures a value is selected before form submission with the required attribute.
+size: Controls the number of visible options in the dropdown list using the size attribute.
+-->
+
+<html>
+    <body>
+        <form>
+            <label for="fruits"> Choose a fruit: </label>
+            <select id="fruits" name = "fruits" required size="2">
+                <option value="apple">Apple</option>    
+                <option value="banana">Banana</option> 
+                <option value="a">A</option>    
+                <option value="b">B</option>   
+            </select>
+        </form>
+    </body>
+</html>
+
+<html>
+    <body>
+        <form action=" " method="POST">
+            <select name="Bikes" multiple>
+                <option value="HeroHonda">HeroHonda</option>
+                <option value="Splender">Splender</option>
+                <option value="Ninja">Ninja</option>
+                <option value="Pulsav">Pulsav</option>
+            </select>
+            <br>
+            <br>
+            <input type="submit" value="SUBMIT">
+        </form>
+
+        <p>Hold down the Ctrl (windows) / 
+          Command (Mac) button to select multiple options.</p>
+    </body>
+</html>
+
+<html>
+    <body>
+        <form>
+            <select disabled>
+            <option value="binary">Binary Search</option>
+            <option value="linear">Linear Search</option>
+            <option value="interpolation">Interpolation Search</option>
+        </select>
+        
+        <input type="submit" value="SUBMIT">
+        </form>
+    </body>
+</html>
